@@ -13,4 +13,5 @@ Welcome to the LagrangePoints wiki!
      </TR><TR class="highlight"><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="10" onblur="writeValue(this.innerHTML)">0.964889</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="20" onblur="writeValue(this.innerHTML)">0.959492</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="30" onblur="writeValue(this.innerHTML)">0.171187</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="40" onblur="writeValue(this.innerHTML)">0.0344461</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="50" onblur="writeValue(this.innerHTML)">0.754687</div></TD>
      </TR></TABLE>
 
+T_n = \left\{(x_1,\dots,x_n):x_i \geq 0, \sum_{i=1}^n x_i \leq 1\right\}
 
