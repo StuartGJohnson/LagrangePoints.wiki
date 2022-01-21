@@ -2,7 +2,7 @@
 
 Welcome to the LagrangePoints wiki!
 
-A two-body system of masses $`m_0`$ and $`m_1`$ in uniform circulation motion in the $`xy`$ plane about their center of mass at $`(0,0)`$ can be described for all time in a co-rotating coordinate system such that $`r_0 = (-x_0,0)`$ and $`r_1 = (x_1,0)`$ describe the positions of the corresponding masses.
+A two-body system of masses $`m_0`$ and $`m_1`$ in uniform circulation motion in the $`xy`$ plane about their center of mass at $`(0,0)`$ can be described for all time in a co-rotating coordinate system such that $`r_0 = (-x_0,0)`$ and $`r_1 = (x_1,0)`$ define the positions of the corresponding masses.
 
 ![Fictitious system 1](https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png)
 
