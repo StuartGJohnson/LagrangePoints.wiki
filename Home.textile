@@ -1,8 +1,8 @@
 <p dir="auto"><a href="https://chrome.google.com/webstore/detail/xdoc/anidddebgkllnnnnjfkmjcaallemhjee" rel="nofollow"><img src="https://camo.githubusercontent.com/8d6646d9efd98ffed456b73a3c5503ea3615cf6b59ef45519b9104dbc9f5163c/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656e6465726564253230776974682d78646f632d6632656563623f7374796c653d666c61742d737175617265" alt="xdoc" data-canonical-src="https://img.shields.io/badge/Rendered%20with-xdoc-f2eecb?style=flat-square" style="max-width: 100%;"></a></p>
 
-Welcome to the LagrangePoints wiki!
+Welcome to the LagrangePoints wiki <pre lang="math"><code></code></pre>!
 
-A two-body system of masses <pre lang="math">m_0</pre> and $ `m_1` $ in uniform circulation motion in the $`xy`$ plane about their center of mass at $`(0,0)`$ can be described for all time in a co-rotating coordinate system such that <pre lang="math"><code>(x_0, 0)</code></pre> and <pre lang="math"><code>(x_1,0)</code></pre> describe the corresponding masses.
+A two-body system of masses $`m_0`$ and $`m_1`$ in uniform circulation motion in the $`xy`$ plane about their center of mass at $`(0,0)`$ can be described for all time in a co-rotating coordinate system such that <pre lang="math"><code>(x_0, 0)</code></pre> and <pre lang="math"><code>(x_1,0)</code></pre> describe the corresponding masses.
 
 !https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png(Fictitious system 1)!
 
