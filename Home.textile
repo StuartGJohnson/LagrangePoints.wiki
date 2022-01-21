@@ -4,6 +4,8 @@ Welcome to the LagrangePoints <pre lang="math"><code>wiki</code></pre>
 
 A two-body system of masses $`m_0`$ and $`m_1`$ in uniform circulation motion in the $`xy`$ plane about their center of mass at $`(0,0)`$ can be described for all time in a co-rotating coordinate system such that <pre lang="math"><code>(x_0, 0)</code></pre> and <pre lang="math"><code>(x_1,0)</code></pre> describe the corresponding masses.
 
+A two-body system of masses $`m_0`$ and $`m_1`$ in uniform circulation motion in the $`xy`$ plane about their center of mass at $`(0,0)`$ can be described for all time in a co-rotating coordinate system such that $`(x_0,0)`$ and $`(x_1,0)`$ describe the corresponding masses.
+
 !https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png(Fictitious system 1)!
 
 <TABLE id="table"><TR><TD class="columnLabel">system</TD><TD class="columnLabel">coord</TD><TD class="columnLabel">L1</TD><TD class="columnLabel">L2</TD><TD class="columnLabel">L3</TD><TD class="columnLabel">L4</TD><TD class="columnLabel">L5</TD></TR>
