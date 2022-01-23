@@ -6,21 +6,21 @@ A two-body system of masses $`m_0`$ and $`m_1`$ in uniform circulation motion in
 
 <pre lang="math"><code>
 \begin{equation}
-f_c + f_g = 0
+f_c = -f_g
 \end{equation}
 </code></pre>
 <pre lang="math"><code>
 \begin{equation}
-m_0 \omega^2 x_0 - \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2} = 0
+m_0 \omega^2 x_0 = \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2}
 \end{equation}
 </code></pre>
 <pre lang="math"><code>
 \begin{equation}
-m_1 \omega^2 x_1 - \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2} = 0
+m_1 \omega^2 x_1 = \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2}
 \end{equation}
 </code></pre>
 
-Dividing equation 2 and 3 results in the relation between masses $`m_0`$ and $`m_1`$ and their fixed positions in co-rotating space:
+Dividing equation 2 by equation 3 results in the relation between masses $`m_0`$ and $`m_1`$ and their fixed positions in co-rotating space:
 <pre lang="math"><code>
 \begin{equation}
 \frac{x_0}{x_1} = \frac{m_1}{m_0}
