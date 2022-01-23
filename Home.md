@@ -27,6 +27,14 @@ Dividing equation 2 by equation 3 results in the relation between masses $`m_0`$
 \end{equation}
 </code></pre>
 
+In order to define the Lagrange points, let's consider the force on an infinitesimal mass $`m`$ at position $`\vec{r} = r\hat{r}`$. For $`m`$ in uniform circular motion about the center of mass of $`m_0`$ and $`m_1`$, we have the force equation:
+
+<pre lang="math"><code>
+\begin{equation}
+f = f_c\left(m,r\right) - f_g\left(m, m_0, \vec{r}-\vec{r_0}\right)
+\end{equation}
+</code></pre>
+
 
 ![Fictitious system 1](https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png)
 
