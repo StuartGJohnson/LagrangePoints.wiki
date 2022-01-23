@@ -27,6 +27,11 @@ f = f_c\left(m,r\right) - f_g\left(m, m_0, \vec{r}-\vec{r_0}\right) - f_g\left(m
 
 Note that since this infinitesimal mass $`m`$ is stationary in the co-rotating frame, there are no other fictitious forces acting on it. For example, if $`m`$ had non-zero radial velocity, it would experience a Coriolis force as well. Also, the fact that $`m`$ is far less than either $`m_0`$ or $`m_1`$ allows us to ignore it's negligible contribution to the spatial configuration of this system of bodies. Finally, we are considering all masses to be point masses; the formulas for $`f_g`$ do not hold within the physical extent of the masses (amongst other issues!).
 
+Writing out equation 5 in it's full glory results in:
+<pre lang="math"><code>
+f = m \omega^2 \vec{r} - G m m_0 \frac{\vec{r}-vec{r_0}}{\left|\vec{r}-vec{r_0}\right|^3} - G m m_1 \frac{\vec{r}-vec{r_1}}{\left|\vec{r}-vec{r_1}\right|^3} \qquad \qquad (6)
+</code></pre>
+
 ![Fictitious system 1](https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png)
 
 <TABLE id="table"><TR><TD class="columnLabel">system</TD><TD class="columnLabel">coord</TD><TD class="columnLabel">L1</TD><TD class="columnLabel">L2</TD><TD class="columnLabel">L3</TD><TD class="columnLabel">L4</TD><TD class="columnLabel">L5</TD></TR>
