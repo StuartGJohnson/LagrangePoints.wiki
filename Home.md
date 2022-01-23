@@ -78,7 +78,7 @@ A little plotting of $`\left|\vec{f}\right|`$ (see below) reveals 3 additional L
 f_x = 0 \begin{cases}
      -n (x_0+x_1) < x < x_0 - \eps &\text{for L_3}\\
      -x_0 + \eps < x < x_1 - \eps - \eps&\text{for L_1}\\
-     x_1 + \eps < x < n (x_0+x_1) &\text{otherwise}
+     x_1 + \eps < x < n (x_0+x_1) &\text{for L_2}
   \end{cases}
 </code></pre>
 
