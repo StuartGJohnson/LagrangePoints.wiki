@@ -20,6 +20,14 @@ m_1 \omega^2 x_1 - \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2} = 0
 \end{equation}
 </code></pre>
 
+Dividing equation 2 and 3 results in the relation between masses $`m_0`$ and $`m_1`$ and their fixed positions in co-rotating space:
+<pre lang="math"><code>
+\begin{equation}
+\frac{x_0}{x_1} = \frac{m_1}{m_0}
+\end{equation}
+</code></pre>
+
+
 ![Fictitious system 1](https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png)
 
 <TABLE id="table"><TR><TD class="columnLabel">system</TD><TD class="columnLabel">coord</TD><TD class="columnLabel">L1</TD><TD class="columnLabel">L2</TD><TD class="columnLabel">L3</TD><TD class="columnLabel">L4</TD><TD class="columnLabel">L5</TD></TR>
