@@ -8,29 +8,21 @@ A two-body system of masses $`m_0`$ and $`m_1`$ in uniform circulation motion in
 f_c = -f_g \qquad \qquad (1)
 </code></pre>
 <pre lang="math"><code>
-\begin{equation}
-m_0 \omega^2 x_0 = \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2}
-\end{equation}
+m_0 \omega^2 x_0 = \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2} \qquad \qquad (2)
 </code></pre>
 <pre lang="math"><code>
-\begin{equation}
-m_1 \omega^2 x_1 = \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2}
-\end{equation}
+m_1 \omega^2 x_1 = \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2} \qquad \qquad (3)
 </code></pre>
 
 Dividing equation 2 by equation 3 results in the relation between masses $`m_0`$ and $`m_1`$ and their fixed positions in co-rotating space:
 <pre lang="math"><code>
-\begin{equation}
-\frac{x_0}{x_1} = \frac{m_1}{m_0}
-\end{equation}
+\frac{x_0}{x_1} = \frac{m_1}{m_0} \qquad \qquad (4)
 </code></pre>
 
 In order to define the Lagrange points, let's consider the force on an infinitesimal mass $`m`$ at position $`\vec{r} = r\hat{r}`$. For $`m`$ in uniform circular motion about the center of mass of $`m_0`$ and $`m_1`$, we have the force equation:
 
 <pre lang="math"><code>
-\begin{equation}
-f = f_c\left(m,r\right) - f_g\left(m, m_0, \vec{r}-\vec{r_0}\right) - f_g\left(m, m_1, \vec{r}-\vec{r_1}\right)
-\end{equation}
+f = f_c\left(m,r\right) - f_g\left(m, m_0, \vec{r}-\vec{r_0}\right) - f_g\left(m, m_1, \vec{r}-\vec{r_1}\right) \qquad \qquad (5)
 </code></pre>
 
 
