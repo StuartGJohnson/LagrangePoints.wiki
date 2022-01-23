@@ -72,7 +72,7 @@ many terms will cancel out. A little more experimentation reveals that, indeed, 
 
 equation 10 is satisfied. These are two Lagrange points forming an equilateral triangle in $`xy`$ location with $`m_0`$ and $`m_1`$. These  are by convention referred to as $`L_4`$ and $`L_5`$, and are invariant to the mass ratio of $`m_0`$ and $`m_1`$ - although the shape of the forces _near_ $`L_4`$ and $`L_5`$ is heavily influenced by the mass ratio.
 
-A little plotting of $`\log\left(\left|\vec{f}\right|\right)`$ (see below) reveals 3 additional Lagrange points along the $`x`$-axis of the co-rotating coordinate system. These 3 solutions lie to either side of $`m_0`$ and $`m_1`$ and another between the two masses. The solution for these Lagrange points are the roots of a fifth-order equation in $`x`$. It is a straightforward matter to use a numerical solver to obtain these 3 Lagrange points. Especially convenient is a solver (such as MATLAB's fzero()) which accepts the root brackets, specifically:
+A little plotting of $`\log\left(\left|\vec{f}\right|\right)`$ (see figures below) reveals 3 additional Lagrange points along the $`x`$-axis of the co-rotating coordinate system. These 3 solutions lie to either side of $`m_0`$ and $`m_1`$ and another between the two masses. The solution for these Lagrange points are the roots of a fifth-order equation in $`x`$. It is a straightforward matter to use a numerical solver to obtain these 3 Lagrange points. Especially convenient is a solver (such as MATLAB's fzero()) which accepts the root brackets, specifically:
 
 <pre lang="math"><code>
 f_x(x) = 0 \, \text{s.t.} \begin{cases}
