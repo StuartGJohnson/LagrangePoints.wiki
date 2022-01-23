@@ -10,10 +10,14 @@ f_c + f_g = 0
 \end{equation}
 </code></pre>
 <pre lang="math"><code>
+\begin{equation}
 m_0 \omega^2 x_0 - \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2} = 0
+\end{equation}
 </code></pre>
 <pre lang="math"><code>
+\begin{equation}
 m_1 \omega^2 x_1 - \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2} = 0
+\end{equation}
 </code></pre>
 
 ![Fictitious system 1](https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png)
