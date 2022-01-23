@@ -66,7 +66,7 @@ many terms will cancel out. A little more experimentation reveals that, indeed, 
 \left|\vec{r}-\vec{r}_0\right| = \left|\vec{r}-\vec{r}_1\right| = x_0 + x_1
 </code></pre>
 
-equation 10 is satisfied. These are two Lagrange points forming an equilateral triangle in $`xy`$ location with $`m_0`$ and $`m_1`$. These  are by convention referred to as $`L_4`$ and $`L_5`$, and are invariant to the mass ratio of $`m_0`$ and $`m_1`$ - although the shape of the forces _near_ $`L_4`$ and $`L_5`$ are heavily influenced by the mass ratio.
+equation 10 is satisfied. These are two Lagrange points forming an equilateral triangle in $`xy`$ location with $`m_0`$ and $`m_1`$. These  are by convention referred to as $`L_4`$ and $`L_5`$, and are invariant to the mass ratio of $`m_0`$ and $`m_1`$ - although the shape of the forces _near_ $`L_4`$ and $`L_5`$ is heavily influenced by the mass ratio.
 
 ![Fictitious system 1](https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png)
 
