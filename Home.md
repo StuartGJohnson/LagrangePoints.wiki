@@ -42,6 +42,10 @@ Dividing out common non-zero factors yeilds:
 f\left(\vec{r}\right) \propto \vec{r} - x_1 \left( x_0 + x_1 \right)^2 \frac{\vec{r}-\vec{r}_0}{\left|\vec{r}-\vec{r}_0\right|^3} - x_0 \left( x_0 + x_1 \right)^2 \frac{\vec{r}-\vec{r}_1}{\left|\vec{r}-\vec{r}_1\right|^3} \qquad \qquad (8)
 </code></pre>
 
+Equation 8 also holds in any coordinate system scaled by a constant factor $`\vec{r}' = \vec{r} \gamma`$ - as this factor would scale each of the $`x`$ and $`\vec{r}`$ in the equation and therefore each term. A convenient coordinate system to work in for this case is the normalized coordinate system:
+<pre lang="math"><code>
+\vec{r}_n = \frac{\vec{r}}{x_0 + x_1}
+</code></pre>
 ![Fictitious system 1](https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png)
 
 <TABLE id="table"><TR><TD class="columnLabel">system</TD><TD class="columnLabel">coord</TD><TD class="columnLabel">L1</TD><TD class="columnLabel">L2</TD><TD class="columnLabel">L3</TD><TD class="columnLabel">L4</TD><TD class="columnLabel">L5</TD></TR>
