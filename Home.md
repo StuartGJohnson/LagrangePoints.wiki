@@ -2,6 +2,8 @@
 
 Welcome to the LagrangePoints wiki!
 
+# Forces in a 2-body system in circular orbit about the center of mass
+
 A two-body system of masses $`m_0`$ and $`m_1`$ in uniform circulation motion in the $`xy`$ plane about their center of mass at $`(0,0)`$ can be described for all time in a co-rotating coordinate system such that $`\vec{r}_0 = (-x_0,0)`$ and $`\vec{r}_1 = (x_1,0)`$ define the positions of the corresponding masses. In this co-rotating coordinate system, all stationary (in uniform circular motion) masses are subject to two forces: the gravitational force $`f_g`$ due to all present masses, and the fictitious centrifugal force $`f_c`$ due to the fact that the co-rotating coordinate system is not an inertial reference frame. In particular, our two masses $`m_0`$ and $`m_1`$ each experience $`0`$ total force:
 
 <pre lang="math"><code>
@@ -52,6 +54,8 @@ It is also convenient to shift this coordinate system so that $`m_0`$ (at $`(-x_
 \vec{r}_n = \frac{\vec{r}+\left(x_0,0\right)}{x_0 + x_1} \qquad \qquad (9)
 </code></pre>
 which also conveniently places $`m_1`$ at $`\left(1,0\right)`$.
+
+# Lagrange points in a 2-body system in circular orbit about the center of mass
 
 Solutions $`\vec{r}`$ of 
 <pre lang="math"><code>
