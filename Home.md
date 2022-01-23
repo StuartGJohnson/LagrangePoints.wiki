@@ -31,7 +31,7 @@ In order to define the Lagrange points, let's consider the force on an infinites
 
 <pre lang="math"><code>
 \begin{equation}
-f = f_c\left(m,r\right) - f_g\left(m, m_0, \vec{r}-\vec{r_0}\right)
+f = f_c\left(m,r\right) - f_g\left(m, m_0, \vec{r}-\vec{r_0}\right) - f_g\left(m, m_1, \vec{r}-\vec{r_1}\right)
 \end{equation}
 </code></pre>
 
