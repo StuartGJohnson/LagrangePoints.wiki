@@ -22,7 +22,7 @@ Dividing equation 2 by equation 3 results in the relation between masses $`m_0`$
 In order to define the Lagrange points, let's consider the force on an infinitesimal mass $`m`$ at position $`\vec{r} = r\hat{r}`$. For $`m`$ in uniform circular motion about the center of mass of $`m_0`$ and $`m_1`$, we have the force equation:
 
 <pre lang="math"><code>
-f = f_c\left(m,r\right) - f_g\left(m, m_0, \vec{r}-\vec{r_0}\right) - f_g\left(m, m_1, \vec{r}-\vec{r_1}\right) \qquad \qquad (5)
+f = f_c\left(m,r\right) - f_g\left(m, m_0, \vec{r}-\vec{r}_0\right) - f_g\left(m, m_1, \vec{r}-\vec{r}_1\right) \qquad \qquad (5)
 </code></pre>
 
 Note that since this infinitesimal mass $`m`$ is stationary in the co-rotating frame, there are no other fictitious forces acting on it. For example, if $`m`$ had non-zero radial velocity, it would experience a Coriolis force as well. Also, the fact that $`m`$ is far less than either $`m_0`$ or $`m_1`$ allows us to ignore it's negligible contribution to the spatial configuration of this system of bodies. Finally, we are considering all masses to be point masses; the formulas for $`f_g`$ do not hold within the physical extent of the masses (amongst other issues!).
