@@ -76,11 +76,13 @@ A little plotting of $`\left|\vec{f}\right|`$ (see below) reveals 3 additional L
 
 <pre lang="math"><code>
 f_x = 0 \begin{cases}
-     -n (x_0+x_1) < x < x_0 - \epsilon &\text{for $L_3$}\\
+     x_0 -n (x_0+x_1) < x < x_0 - \epsilon &\text{for $L_3$}\\
      -x_0 + \epsilon < x < x_1 - \epsilon &\text{for $L_1$}\\
-     x_1 + \epsilon < x < n (x_0+x_1) &\text{for $L_2$}
+     x_1 + \epsilon < x < x_1 + n (x_0+x_1) &\text{for $L_2$}
   \end{cases}
 </code></pre>
+
+Note that the outer root limits have been set using $`n=2`$, or $`\pm 2 (x_0+x_1)`$ in the matlab code. It should be sufficient to use $`\pm (x_0+x_1)`$, or $`n=1`$.
 
 ![Fictitious system 1](https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png)
 
