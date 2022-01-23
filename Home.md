@@ -5,11 +5,11 @@ Welcome to the LagrangePoints wiki!
 A two-body system of masses $`m_0`$ and $`m_1`$ in uniform circulation motion in the $`xy`$ plane about their center of mass at $`(0,0)`$ can be described for all time in a co-rotating coordinate system such that $`\vec{r}_0 = (-x_0,0)`$ and $`\vec{r}_1 = (x_1,0)`$ define the positions of the corresponding masses. In this co-rotating coordinate system, all stationary (in uniform circular motion) masses are subject to two forces: the gravitational force $`f_g`$ due to all present masses, and the fictitious centrifugal force $`f_c`$ due to the fact that the co-rotating coordinate system is not an inertial reference frame. In particular, our two masses $`m_0`$ and $`m_1`$ each experience $`0`$ total force:
 
 <pre lang="math"><code>
-\begin{eqnarray}
+\begin{eqnarray*}
 f_c = f_g \\
 m_0 \omega^2 x_0 = \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2} \\
 m_1 \omega^2 x_1 = \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2}
-\end{eqnarray}
+\end{eqnarray*}
 </code></pre>
 
 ![Fictitious system 1](https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png)
