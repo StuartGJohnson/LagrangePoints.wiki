@@ -75,10 +75,10 @@ equation 10 is satisfied. These are two Lagrange points forming an equilateral t
 A little plotting of $`\left|\vec{f}\right|`$ (see below) reveals 3 additional Lagrange points along the $`x`$-axis of the co-rotating coordinate system. These 3 solutions lie to either side of $`m_0`$ and $`m_1`$ and another between the two masses. The solution for these Lagrange points are the roots of a fifth-order equation in $`x`$. It is a straightforward matter to use a numerical solver to obtain these 3 Lagrange points. Especially convenient is a solver (such as MATLAB's fzero()) which accepts the root brackets, specifically:
 
 <pre lang="math"><code>
-f_x = 0 =\begin{cases}
-     -n (x_0+x_1) < x < x_0 - \eps &\text{for L_3}\\
-     -x_0 + \eps < x < x_1 - \eps - \eps&\text{for L_1}\\
-     x_1 + \eps < x < n (x_0+x_1) &\text{for L_2}
+f_x = 0 \begin{cases}
+     -n (x_0+x_1) < x < x_0 - \epsilon &\text{for $L_3$}\\
+     -x_0 + \epsilon < x < x_1 - \epsilon &\text{for $L_1$}\\
+     x_1 + \epsilon < x < n (x_0+x_1) &\text{for $L_2$}
   \end{cases}
 </code></pre>
 
