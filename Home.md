@@ -6,7 +6,7 @@ A two-body system of masses $`m_0`$ and $`m_1`$ in uniform circulation motion in
 
 <pre lang="math"><code>
 \begin{equation}
-f_c = -f_g
+f_c = -f_g \qquad (1)
 \end{equation}
 </code></pre>
 <pre lang="math"><code>
