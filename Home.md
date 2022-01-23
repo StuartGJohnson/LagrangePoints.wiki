@@ -53,6 +53,21 @@ It is also convenient to shift this coordinate system so that $`m_0`$ (at $`(-x_
 </code></pre>
 which also conveniently places $`m_1`$ at $`\left(1,0\right)`$.
 
+Solutions $`\vec{r}`$ of 
+<pre lang="math"><code>
+f\left(\vec{r}\right) = 0 \qquad \qquad (10)
+</code></pre>
+are the Lagrange points of this 2-body system. Squinting at equation 8 suggests that if 
+<pre lang="math"><code>
+\left|\vec{r}-\vec{r}_0\right| = \left|\vec{r}-\vec{r}_1\right|
+</code></pre>
+many terms will cancel out. A little more experimentation reveals that, indeed, if
+<pre lang="math"><code>
+\left|\vec{r}-\vec{r}_0\right| = \left|\vec{r}-\vec{r}_1\right| = x_0 + x_1
+</code></pre>
+
+equation 10 is satisfied. These are two Lagrange points forming an equilateral triangle in $`xy`$ location with $`m_0`$ and $`m_1`$. These  are by convention referred to as $`L_4`$ and $`L_5`$.
+
 ![Fictitious system 1](https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png)
 
 <TABLE id="table"><TR><TD class="columnLabel">system</TD><TD class="columnLabel">coord</TD><TD class="columnLabel">L1</TD><TD class="columnLabel">L2</TD><TD class="columnLabel">L3</TD><TD class="columnLabel">L4</TD><TD class="columnLabel">L5</TD></TR>
