@@ -82,7 +82,7 @@ f_x = 0 \begin{cases}
   \end{cases}
 </code></pre>
 
-since $`\vec{f}`$ only has an $`x`$-component when evaluated at points on the $`x`$-axis. the Note that the outer root limits have been set using $`n=2`$, or $`\pm 2 (x_0+x_1)`$ in the MATLAB code. It should be sufficient to use $`\pm (x_0+x_1)`$, or $`n=1`$.
+since $`\vec{f}`$ only has an $`x`$-component when evaluated at points on the $`x`$-axis. Note that the outer root limits have been set using $`n=2`$, or $`\pm 2 (x_0+x_1)`$ in the MATLAB code. It should be sufficient to use $`\pm (x_0+x_1)`$, or $`n=1`$.
 
 ![Fictitious system 1](https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png)
 
