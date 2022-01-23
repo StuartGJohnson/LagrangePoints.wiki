@@ -46,6 +46,12 @@ Equation 8 also holds in any coordinate system scaled by a constant factor $`\ve
 <pre lang="math"><code>
 \vec{r}_n = \frac{\vec{r}}{x_0 + x_1}
 </code></pre>
+
+It is also convenient to shift this coordinate system so that $`m_0`$ (at $`(-x_0,0)`$ in the center of mass coordinate system) is at the origin:
+<pre lang="math"><code>
+\vec{r}_n = \frac{\vec{r}}{x_0 + x_1} + (x_0, 0) \qquad \qquad (9)
+</code></pre>
+
 ![Fictitious system 1](https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png)
 
 <TABLE id="table"><TR><TD class="columnLabel">system</TD><TD class="columnLabel">coord</TD><TD class="columnLabel">L1</TD><TD class="columnLabel">L2</TD><TD class="columnLabel">L3</TD><TD class="columnLabel">L4</TD><TD class="columnLabel">L5</TD></TR>
