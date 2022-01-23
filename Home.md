@@ -49,7 +49,7 @@ Equation 8 also holds in any coordinate system scaled by a constant factor $`\ve
 
 It is also convenient to shift this coordinate system so that $`m_0`$ (at $`(-x_0,0)`$ in the center of mass coordinate system) is at the origin:
 <pre lang="math"><code>
-\vec{r}_n = \frac{\vec{r}}{x_0 + x_1} + (x_0, 0) \qquad \qquad (9)
+\vec{r}_n = \frac{\vec{r}-\left(x_0,0\right)}{x_0 + x_1} \qquad \qquad (9)
 </code></pre>
 
 ![Fictitious system 1](https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png)
