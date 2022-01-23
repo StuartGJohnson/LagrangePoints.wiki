@@ -51,7 +51,7 @@ It is also convenient to shift this coordinate system so that $`m_0`$ (at $`(-x_
 <pre lang="math"><code>
 \vec{r}_n = \frac{\vec{r}+\left(x_0,0\right)}{x_0 + x_1} \qquad \qquad (9)
 </code></pre>
-which also conveniently places $`m_1`$ at $`left(1,0\right)`$.
+which also conveniently places $`m_1`$ at $`\left(1,0\right)`$.
 
 ![Fictitious system 1](https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png)
 
