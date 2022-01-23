@@ -75,7 +75,7 @@ equation 10 is satisfied. These are two Lagrange points forming an equilateral t
 A little plotting of $`\left|\vec{f}\right|`$ (see below) reveals 3 additional Lagrange points along the $`x`$-axis of the co-rotating coordinate system. These 3 solutions lie to either side of $`m_0`$ and $`m_1`$ and another between the two masses. The solution for these Lagrange points are the roots of a fifth-order equation in $`x`$. It is a straightforward matter to use a numerical solver to obtain these 3 Lagrange points. Especially convenient is a solver (such as MATLAB's fzero()) which accepts the root brackets, specifically:
 
 <pre lang="math"><code>
-f_x(x) = 0 \begin{cases}
+f_x(x) = 0 \mid \begin{cases}
      x_0 -n (x_0+x_1) < x < x_0 - \epsilon &\text{for $L_3$}\\
      -x_0 + \epsilon < x < x_1 - \epsilon &\text{for $L_1$}\\
      x_1 + \epsilon < x < x_1 + n (x_0+x_1) &\text{for $L_2$}
@@ -96,9 +96,5 @@ since $`\vec{f}`$ only has an $`x`$-component when evaluated at points on the $`
 </TR><TR class="highlight"><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="7" onblur="writeValue(this.innerHTML)">Fict. 2</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="15" onblur="writeValue(this.innerHTML)">x</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="23" onblur="writeValue(this.innerHTML)">0.5</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="31" onblur="writeValue(this.innerHTML)">1.69841</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="39" onblur="writeValue(this.innerHTML)">-0.698406</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="47" onblur="writeValue(this.innerHTML)">0.5</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="55" onblur="writeValue(this.innerHTML)">0.5</div></TD>
 </TR><TR class="highlight"><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="8" onblur="writeValue(this.innerHTML)"></div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="16" onblur="writeValue(this.innerHTML)">y</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="24" onblur="writeValue(this.innerHTML)">0</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="32" onblur="writeValue(this.innerHTML)">0</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="40" onblur="writeValue(this.innerHTML)">0</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="48" onblur="writeValue(this.innerHTML)">0.866025</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="56" onblur="writeValue(this.innerHTML)">-0.866025</div></TD>
 </TR></TABLE>
-
-<pre lang="math"><code>
-T_n = \left\{(x_1,\dots,x_n):x_i \geq 0, \sum_{i=1}^n x_i \leq 1\right\}
-</code></pre>
 
 
