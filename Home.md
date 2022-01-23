@@ -29,7 +29,7 @@ Note that since this infinitesimal mass $`m`$ is stationary in the co-rotating f
 
 Writing out equation 5 in it's full glory results in:
 <pre lang="math"><code>
-f = m \omega^2 \vec{r} - G m m_0 \frac{\vec{r}-vec{r}_0}{\left|\vec{r}-vec{r}_0\right|^3} - G m m_1 \frac{\vec{r}-vec{r}_1}{\left|\vec{r}-vec{r}_1\right|^3} \qquad \qquad (6)
+f = m \omega^2 \vec{r} - G m m_0 \frac{\vec{r}-\vec{r}_0}{\left|\vec{r}-\vec{r}_0\right|^3} - G m m_1 \frac{\vec{r}-\vec{r}_1}{\left|\vec{r}-\vec{r}_1\right|^3} \qquad \qquad (6)
 </code></pre>
 
 ![Fictitious system 1](https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png)
