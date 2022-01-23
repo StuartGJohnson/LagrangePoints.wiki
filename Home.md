@@ -72,6 +72,9 @@ many terms will cancel out. A little more experimentation reveals that, indeed, 
 
 equation 10 is satisfied. These are two Lagrange points forming an equilateral triangle in $`xy`$ location with $`m_0`$ and $`m_1`$. These  are by convention referred to as $`L_4`$ and $`L_5`$, and are invariant to the mass ratio of $`m_0`$ and $`m_1`$ - although the shape of the forces _near_ $`L_4`$ and $`L_5`$ is heavily influenced by the mass ratio.
 
+A little plotting of $`\left|\vec{f}\right|`$ (see below) reveals 3 additional Lagrange points along the $`x`$-axis of the co-rotating coordinate system. These 3 solutions lie to either side of $`m_0`$ and $`m_1`$ and another between the two masses. The solution for these Lagrange points are the roots of a fifth-order equation in $`x`$. It is a straightforward matter to use a numerical solver to obtain these 3 Lagrange points. Especially convenient is a solver (such as MATLAB's fzero()) which accepts the root brackets, specifically:
+ 
+
 ![Fictitious system 1](https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png)
 
 <TABLE id="table"><TR><TD class="columnLabel">system</TD><TD class="columnLabel">coord</TD><TD class="columnLabel">L1</TD><TD class="columnLabel">L2</TD><TD class="columnLabel">L3</TD><TD class="columnLabel">L4</TD><TD class="columnLabel">L5</TD></TR>
