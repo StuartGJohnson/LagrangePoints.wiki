@@ -99,5 +99,16 @@ The Lagrange point table below shows the result of the root finding for Lagrange
 </TR><TR class="highlight"><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="8" onblur="writeValue(this.innerHTML)"></div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="16" onblur="writeValue(this.innerHTML)"></div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="24" onblur="writeValue(this.innerHTML)">y</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="32" onblur="writeValue(this.innerHTML)">0</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="40" onblur="writeValue(this.innerHTML)">0</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="48" onblur="writeValue(this.innerHTML)">0</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="56" onblur="writeValue(this.innerHTML)">0.866025</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="64" onblur="writeValue(this.innerHTML)">-0.866025</div></TD>
 </TR></TABLE>
 
-![Fictitious system 1](https://github.com/StuartGJohnson/LagrangePoints/blob/master/fict1.png)
+These 4 systems (with a zoom on the Sun-Earth system near the earth) are shown in the plots of force magnitude and force zero solutions from the table.
+
+![Earth-Moon](https://github.com/StuartGJohnson/LagrangePoints/blob/master/Earth-Moon.png)
+
+![Sun-Earth](https://github.com/StuartGJohnson/LagrangePoints/blob/master/Sun-Earth.png)
+
+![Sun-Earth zoom](https://github.com/StuartGJohnson/LagrangePoints/blob/master/Sun-Earth_zoom.png)
+
+![Fictitious 1](https://github.com/StuartGJohnson/LagrangePoints/blob/master/m0-m1_mr5.png)
+
+![Fictitious 2](https://github.com/StuartGJohnson/LagrangePoints/blob/master/m0-m1_mr1.png)
+
 
