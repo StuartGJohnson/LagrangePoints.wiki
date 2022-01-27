@@ -2,6 +2,10 @@
 
 Welcome to the LagrangePoints wiki!
 
+This bit of math was inspired by Scott Manley's video on YouTube:
+
+Scott Manley. "What Makes Lagrange Points Special Locations In Space" YouTube, Oct. 15 2021, https://www.youtube.com/watch?v=7PHvDj4TDfM&t=681s.
+
 # Forces in a 2-body system in uniform circular motion about the center of mass
 
 A two-body system of masses $`m_0`$ and $`m_1`$ in uniform circular motion in the $`xy`$ plane about their center of mass at $`(0,0)`$ can be described in a co-rotating coordinate system such that
