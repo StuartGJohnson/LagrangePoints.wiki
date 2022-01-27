@@ -1,6 +1,6 @@
 <p dir="auto"><a href="https://chrome.google.com/webstore/detail/xdoc/anidddebgkllnnnnjfkmjcaallemhjee" rel="nofollow"><img src="https://camo.githubusercontent.com/8d6646d9efd98ffed456b73a3c5503ea3615cf6b59ef45519b9104dbc9f5163c/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f52656e6465726564253230776974682d78646f632d6632656563623f7374796c653d666c61742d737175617265" alt="xdoc" data-canonical-src="https://img.shields.io/badge/Rendered%20with-xdoc-f2eecb?style=flat-square" style="max-width: 100%;"></a></p>
 
-Welcome to the LagrangePoints wiki!
+Welcome to the LagrangePoints wiki! The analysis below is the start of a project whose goal is the modeling of spacecraft control in [Simulink](https://www.mathworks.com/products/simulink.html) and Modelica. All mathematical and theoretical mistakes are to be blamed on the author of this wiki!
 
 References:
 
