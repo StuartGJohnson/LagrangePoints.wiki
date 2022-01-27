@@ -2,9 +2,15 @@
 
 Welcome to the LagrangePoints wiki!
 
+References:
+
 This bit of math was inspired by Scott Manley's video on YouTube:
 
 Scott Manley. "What Makes Lagrange Points Special Locations In Space" YouTube, Oct. 15 2021, https://www.youtube.com/watch?v=7PHvDj4TDfM&t=681s.
+
+Also see:
+
+John Baez, "Lagrange Points", Jan. 21, 2009, https://math.ucr.edu/home/baez/lagrange.html
 
 # Forces in a 2-body system in uniform circular motion about the center of mass
 
