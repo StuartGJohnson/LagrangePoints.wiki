@@ -34,7 +34,7 @@ Dividing equation 2 by equation 3 results in the relation between masses $`m_0`$
 \frac{x_0}{x_1} = \frac{m_1}{m_0} \qquad \qquad (4)
 </code></pre>
 
-In order to define the Lagrange points, let's consider the force on an infinitesimal mass $`m`$ at position $`\vec{r} = r\hat{r}`$. For $`m`$ in uniform circular motion about the center of mass of $`m_0`$ and $`m_1`$, we have the force equation:
+In order to define the Lagrange points, let's consider the force on an infinitesimal mass [Scott Manley, 2021] $`m`$ at position $`\vec{r} = r\hat{r}`$. For $`m`$ in uniform circular motion about the center of mass of $`m_0`$ and $`m_1`$, we have the force equation:
 
 <pre lang="math"><code>
 f = f_c\left(m,r\right) - f_g\left(m, m_0, \vec{r}-\vec{r}_0\right) - f_g\left(m, m_1, \vec{r}-\vec{r}_1\right) \qquad \qquad (5)
