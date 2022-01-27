@@ -10,7 +10,7 @@ Scott Manley. "What Makes Lagrange Points Special Locations In Space" YouTube, O
 
 Also see:
 
-John Baez, "Lagrange Points", Jan. 21, 2009, https://math.ucr.edu/home/baez/lagrange.html
+John Baez, "Lagrange Points", Jan. 21 2009, https://math.ucr.edu/home/baez/lagrange.html.
 
 # Forces in a 2-body system in uniform circular motion about the center of mass
 
