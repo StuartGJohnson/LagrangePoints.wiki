@@ -57,7 +57,7 @@ It is also convenient to shift this coordinate system so that $`m_0`$ (at $`(-x_
 </code></pre>
 which also conveniently places $`m_1`$ at $`\left(1,0\right)`$.
 
-# Lagrange points in a 2-body system in circular orbit about the center of mass
+# Lagrange points in a 2-body system in uniform circular motion about the center of mass
 
 Solutions $`\vec{r}`$ of 
 <pre lang="math"><code>
