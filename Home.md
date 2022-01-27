@@ -21,7 +21,7 @@ A two-body system of masses $`m_0`$ and $`m_1`$ in uniform circular motion in th
  \vec{r}_1 = (x_1,0), x_1 > 0 \\
 </code></pre>
 
-define the positions of the corresponding masses. In this co-rotating coordinate system, each stationary (in uniform circular motion) mass is subject to two forces: the gravitational force $`f_g`$ due to all the other masses, and the fictitious centrifugal force $`f_c`$ due to the fact that the co-rotating coordinate system is not an inertial reference frame. In particular, our two stationary masses $`m_0`$ and $`m_1`$ must each experience $`0`$ total force:
+define the positions of the corresponding masses. In this co-rotating coordinate system, each stationary (in uniform circular motion) mass is subject to two forces: the gravitational force $`f_g`$ due to all the other masses, and the fictitious centrifugal force $`f_c`$ due to the fact that the co-rotating coordinate system is not an inertial reference frame. In particular, our two masses $`m_0`$ and $`m_1`$ must each experience $`0`$ total force:
 
 <pre lang="math"><code>
 0 = f_c + f_g \qquad \qquad (1)
