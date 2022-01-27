@@ -78,7 +78,7 @@ which also conveniently places $`m_1`$ at $`\left(1,0\right)`$.
 
 Solutions $`\vec{r}`$ of 
 <pre lang="math"><code>
-f\left(\vec{r}\right) = 0 \qquad \qquad (10)
+\vec{f}\left(\vec{r}\right) = 0 \qquad \qquad (10)
 </code></pre>
 are the Lagrange points of this 2-body system. Squinting at equation 8 suggests that if 
 <pre lang="math"><code>
