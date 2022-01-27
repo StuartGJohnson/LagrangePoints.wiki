@@ -21,10 +21,10 @@ A two-body system of masses $`m_0`$ and $`m_1`$ in uniform circular motion in th
  \vec{r}_1 = (x_1,0), x_1 > 0 \\
 </code></pre>
 
-define the positions of the corresponding masses. In this co-rotating coordinate system, each stationary (in uniform circular motion) mass is subject to two forces: the gravitational force $`f_g`$ due to all the other masses, and the fictitious centrifugal force $`f_c`$ due to the fact that the co-rotating coordinate system is not an inertial reference frame. In particular, our two masses $`m_0`$ and $`m_1`$ must each experience $`0`$ total force:
+define the positions of the corresponding masses. In this co-rotating coordinate system, each stationary (in uniform circular motion) mass is subject to two forces: the gravitational force $`\vec{f}_g`$ due to all the other masses, and the fictitious centrifugal force $`\vec{f}_c`$ due to the fact that the co-rotating coordinate system is not an inertial reference frame. In particular, our two masses $`m_0`$ and $`m_1`$ must each experience $`0`$ total force:
 
 <pre lang="math"><code>
-0 = f_c + f_g \qquad \qquad (1)
+0 = \vec{f}_c + \vec{f}_g \qquad \qquad (1)
 </code></pre>
 
 Since both objects are rotating at constant angular velocity $`\omega`$, equation 1 yields the following for masses $`m_0`$ and $`m_1`$, respectively:
@@ -43,24 +43,24 @@ Dividing equation 2 by equation 3 results in the relation between masses $`m_0`$
 In order to define the Lagrange points, let's consider the force on an infinitesimal mass [Scott Manley, 2021] $`m`$ at position $`\vec{r} = r\hat{r}`$. For $`m`$ in uniform circular motion about the center of mass of $`m_0`$ and $`m_1`$, we have the force equation:
 
 <pre lang="math"><code>
-f = f_c\left(m,r\right) - f_g\left(m, m_0, \vec{r}-\vec{r}_0\right) - f_g\left(m, m_1, \vec{r}-\vec{r}_1\right) \qquad \qquad (5)
+\vec{f} = \vec{f}_c\left(m,r\right) - \vec{f}_g\left(m, m_0, \vec{r}-\vec{r}_0\right) - \vec{f}_g\left(m, m_1, \vec{r}-\vec{r}_1\right) \qquad \qquad (5)
 </code></pre>
 
-Note that since this infinitesimal mass $`m`$ is stationary in the co-rotating frame, there are no other fictitious forces acting on it. For example, if $`m`$ had non-zero velocity, it would experience a Coriolis force as well. Also, the fact that $`m`$ is far less than either $`m_0`$ or $`m_1`$ allows us to ignore it's negligible contribution to the spatial configuration of this system of bodies. Finally, we are considering all masses to be point masses; the formulas for $`f_g`$ do not hold within the physical extent of the masses (amongst other issues!).
+Note that since this infinitesimal mass $`m`$ is stationary in the co-rotating frame, there are no other fictitious forces acting on it. For example, if $`m`$ had non-zero velocity, it would experience a Coriolis force as well. Also, the fact that $`m`$ is far less than either $`m_0`$ or $`m_1`$ allows us to ignore it's negligible contribution to the spatial configuration of this system of bodies. Finally, we are considering all masses to be point masses; the formulas for $`\vec{f}_g`$ do not hold within the physical extent of the masses (amongst other issues!).
 
 Writing out equation 5 in it's full glory results in:
 <pre lang="math"><code>
-f = m \omega^2 \vec{r} - G m m_0 \frac{\vec{r}-\vec{r}_0}{\left|\vec{r}-\vec{r}_0\right|^3} - G m m_1 \frac{\vec{r}-\vec{r}_1}{\left|\vec{r}-\vec{r}_1\right|^3} \qquad \qquad (6)
+\vec{f} = m \omega^2 \vec{r} - G m m_0 \frac{\vec{r}-\vec{r}_0}{\left|\vec{r}-\vec{r}_0\right|^3} - G m m_1 \frac{\vec{r}-\vec{r}_1}{\left|\vec{r}-\vec{r}_1\right|^3} \qquad \qquad (6)
 </code></pre>
 
 We can use equations 2 and 3 to entirely recast equation 6 in terms of locations in co-rotating space:
 <pre lang="math"><code>
-f = m \omega^2 \vec{r} - m \omega^2 x_1 \left( x_0 + x_1 \right)^2 \frac{\vec{r}-\vec{r}_0}{\left|\vec{r}-\vec{r}_0\right|^3} - m \omega^2 x_0 \left( x_0 + x_1 \right)^2 \frac{\vec{r}-\vec{r}_1}{\left|\vec{r}-\vec{r}_1\right|^3} \qquad \qquad (7)
+\vec{f} = m \omega^2 \vec{r} - m \omega^2 x_1 \left( x_0 + x_1 \right)^2 \frac{\vec{r}-\vec{r}_0}{\left|\vec{r}-\vec{r}_0\right|^3} - m \omega^2 x_0 \left( x_0 + x_1 \right)^2 \frac{\vec{r}-\vec{r}_1}{\left|\vec{r}-\vec{r}_1\right|^3} \qquad \qquad (7)
 </code></pre>
 
 Dividing out common non-zero factors yeilds:
 <pre lang="math"><code>
-f\left(\vec{r}\right) \propto \vec{r} - x_1 \left( x_0 + x_1 \right)^2 \frac{\vec{r}-\vec{r}_0}{\left|\vec{r}-\vec{r}_0\right|^3} - x_0 \left( x_0 + x_1 \right)^2 \frac{\vec{r}-\vec{r}_1}{\left|\vec{r}-\vec{r}_1\right|^3} \qquad \qquad (8)
+\vec{f}\left(\vec{r}\right) \propto \vec{r} - x_1 \left( x_0 + x_1 \right)^2 \frac{\vec{r}-\vec{r}_0}{\left|\vec{r}-\vec{r}_0\right|^3} - x_0 \left( x_0 + x_1 \right)^2 \frac{\vec{r}-\vec{r}_1}{\left|\vec{r}-\vec{r}_1\right|^3} \qquad \qquad (8)
 </code></pre>
 
 Equation 8 also holds in any coordinate system scaled by a constant factor $`\vec{r}' = \vec{r} \gamma`$ - as this factor would scale each of the $`x`$ and $`\vec{r}`$ in the equation and therefore each term. A convenient coordinate system to work in for this case is the normalized coordinate system:
