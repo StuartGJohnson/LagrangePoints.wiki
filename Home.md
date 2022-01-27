@@ -58,7 +58,7 @@ We can use equations 2 and 3 to entirely recast equation 6 in terms of locations
 \vec{f} = m \omega^2 \vec{r} - m \omega^2 x_1 \left( x_0 + x_1 \right)^2 \frac{\vec{r}-\vec{r}_0}{\left|\vec{r}-\vec{r}_0\right|^3} - m \omega^2 x_0 \left( x_0 + x_1 \right)^2 \frac{\vec{r}-\vec{r}_1}{\left|\vec{r}-\vec{r}_1\right|^3} \qquad \qquad (7)
 </code></pre>
 
-Dividing out common non-zero factors yeilds:
+Dividing out common non-zero factors yields:
 <pre lang="math"><code>
 \vec{f}\left(\vec{r}\right) \propto \vec{r} - x_1 \left( x_0 + x_1 \right)^2 \frac{\vec{r}-\vec{r}_0}{\left|\vec{r}-\vec{r}_0\right|^3} - x_0 \left( x_0 + x_1 \right)^2 \frac{\vec{r}-\vec{r}_1}{\left|\vec{r}-\vec{r}_1\right|^3} \qquad \qquad (8)
 </code></pre>
