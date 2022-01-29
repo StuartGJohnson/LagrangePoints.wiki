@@ -23,9 +23,9 @@ $$\vec{r}_0 = (-x_0,0), x_0 > 0 \\\\\\
 
 define the positions of the corresponding masses. In this co-rotating coordinate system, each stationary (in uniform circular motion) mass is subject to two forces: the gravitational force $\vec{f}_g$ due to all the other masses, and the fictitious centrifugal force $\vec{f}_c$ due to the fact that the co-rotating coordinate system is not an inertial reference frame. In particular, our two masses $m_0$ and $m_1$ must each experience $0$ total force:
 
-<pre lang="math"><code>
+$$
 0 = \vec{f}_c + \vec{f}_g \qquad \qquad (1)
-</code></pre>
+$$
 
 Since both objects are rotating at constant angular velocity $\omega$, equation 1 yields the following for masses $m_0$ and $m_1$, respectively:
 <pre lang="math"><code>
