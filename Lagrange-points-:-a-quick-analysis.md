@@ -13,8 +13,8 @@ Scott Manley. "What Makes Lagrange Points Special Locations In Space" YouTube, O
 Also see:
 
 John Baez, "Lagrange Points", Jan. 21 2009, https://math.ucr.edu/home/baez/lagrange.html.
-
-# Forces in a 2-body system in uniform circular motion about the center of mass
+ 
+## Forces in a 2-body system in uniform circular motion about the center of mass
 
 A two-body system of masses $m_0$ and $m_1$ in uniform circular motion in the $xy$ plane about their center of mass at $(0,0)$ can be described in a co-rotating coordinate system such that
 
@@ -78,7 +78,7 @@ $$
 $$
 which also conveniently places $m_1$ at ${\vec{r}}_{1}\thinspace' = \left(1,0\right)$.
 
-# Lagrange points in a 2-body system in uniform circular motion about the center of mass
+## Lagrange points in a 2-body system in uniform circular motion about the center of mass
 
 Solutions $\vec{r}$ of 
 $$
