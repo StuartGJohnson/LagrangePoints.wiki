@@ -29,6 +29,8 @@ $$
 0 = \vec{f}_c + \vec{f}_g \qquad \qquad (1)
 $$
 
+Note that real two-body systems do not exist in isolation, do not quite orbit in a single plane, and are not populated by bodies following circular orbits! So these are all approximations of forces acting on actual small bodies.
+
 Since both objects are rotating at constant angular velocity $\omega$, equation 1 yields the following for masses $m_0$ and $m_1$, respectively:
 $$
 m_0 \omega^2 x_0 = \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2} \qquad \qquad (2)
@@ -105,9 +107,7 @@ $$
 
 since $\vec{f}$ only has an $x$-component when evaluated at points on the $x$-axis. Note that the outer root limits have been set using $n=2$, or $\pm 2 (x_0+x_1)$ in the MATLAB code. It should be sufficient to use $\pm (x_0+x_1)$, or $n=1$.
 
-The Lagrange point table below shows the result of the root finding for Lagrange points $L_1$ - $L_3$ and the invariant $L_4$ and $L_5$ points for a range of mass ratios. The last two two-body systems are fictitious, and meant to show what happens at mass ratios near unity. The x and y coordinates are in the normalized, shifted coordinate system such that $m_0$ is located at $\vec{r}_0 = \left(0,0\right)$ and $M_1$ is located at $\vec{r}_1 = \left(1,0\right)$.
-
-Also note that the Sun-Earth and Earth-Moon systems do not exist in isolation, do not quite orbit in a single plane, and are not populated by bodies following circular orbits! So these are all approximations of forces acting on actual small bodies.
+The Lagrange point table below shows the result of the root finding for Lagrange points $L_1$ - $L_3$ and the invariant $L_4$ and $L_5$ points for a range of mass ratios. The last two two-body systems are fictitious, and meant to show what happens at mass ratios near unity. The x and y coordinates are in the normalized, shifted coordinate system such that $m_0$ is located at $\vec{r}_0 = \left(0,0\right)$ and $m_1$ is located at $\vec{r}_1 = \left(1,0\right)$.
 
 <TABLE id="table"><TR><TD class="columnLabel">system</TD><TD class="columnLabel">m0/m1</TD><TD class="columnLabel">coord</TD><TD class="columnLabel">L1</TD><TD class="columnLabel">L2</TD><TD class="columnLabel">L3</TD><TD class="columnLabel">L4</TD><TD class="columnLabel">L5</TD></TR>
 <TR class="highlight"><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="1" onblur="writeValue(this.innerHTML)">Earth-Moon</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="9" onblur="writeValue(this.innerHTML)">81.3</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="17" onblur="writeValue(this.innerHTML)">x</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="25" onblur="writeValue(this.innerHTML)">0.849065</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="33" onblur="writeValue(this.innerHTML)">1.16783</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="41" onblur="writeValue(this.innerHTML)">-0.992912</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="49" onblur="writeValue(this.innerHTML)">0.5</div></TD><TD class="data highlight" onclick="writeIndex(this.parentNode.rowIndex)"><div contenteditable="false" tabindex="57" onblur="writeValue(this.innerHTML)">0.5</div></TD>
