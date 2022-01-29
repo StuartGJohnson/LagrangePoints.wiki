@@ -28,12 +28,12 @@ $$
 $$
 
 Since both objects are rotating at constant angular velocity $\omega$, equation 1 yields the following for masses $m_0$ and $m_1$, respectively:
-<pre lang="math"><code>
+$$
 m_0 \omega^2 x_0 = \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2} \qquad \qquad (2)
-</code></pre>
-<pre lang="math"><code>
+$$
+$$
 m_1 \omega^2 x_1 = \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2} \qquad \qquad (3)
-</code></pre>
+$$
 
 Dividing equation 2 by equation 3 results in the relation between masses $m_0$ and $m_1$ and their fixed positions in co-rotating space:
 <pre lang="math"><code>
