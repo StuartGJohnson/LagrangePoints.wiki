@@ -1,5 +1,6 @@
 Rendered with: [MathJax for Github](https://chrome.google.com/webstore/detail/mathjax-plugin-for-github/ioemnmodlmafdkllaclgeombjnmnbima?hl=en)
-(Yes, it seems you need Chrome to see latex equations in a Github Wiki)
+
+It seems you need Chrome to see Latex equations in a Github Wiki. Also note that Chrome extensions are not available in Chrome on Android or iOS.
 
 Welcome to the LagrangePoints wiki! The analysis below is the start of a project whose goal is the modeling of spacecraft control in [Simulink](https://www.mathworks.com/products/simulink.html) and [Modelica](https://modelica.org/). All mathematical and theoretical mistakes are to be blamed on the author of this wiki!
 
