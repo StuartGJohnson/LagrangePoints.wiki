@@ -105,7 +105,7 @@ $$
 
 since $\vec{f}$ only has an $x$-component when evaluated at points on the $x$-axis. Note that the outer root limits have been set using $n=2$, or $\pm 2 (x_0+x_1)$ in the MATLAB code. It should be sufficient to use $\pm (x_0+x_1)$, or $n=1$.
 
-The Lagrange point table below shows the result of the root finding for Lagrange points $L_1$ - $L_3$ and the invariant $L_4$ and $L_5$ points for a range of mass ratios. The last two two-body systems are fictitious, and meant to show what happens at mass ratios near unity.
+The Lagrange point table below shows the result of the root finding for Lagrange points $L_1$ - $L_3$ and the invariant $L_4$ and $L_5$ points for a range of mass ratios. The last two two-body systems are fictitious, and meant to show what happens at mass ratios near unity. The x and y coordinates are in the normalized, shifted coordinate system such that $m_0$ is located at $\vec{r}_0 = \left(0,0\right)$ and $M_1$ is located at $\vec{r}_1 = \left(1,0\right)$.
 
 Also note that the Sun-Earth and Earth-Moon systems do not exist in isolation, do not quite orbit in a single plane, and are not populated by bodies following circular orbits! So these are all approximations of forces acting on actual small bodies.
 
