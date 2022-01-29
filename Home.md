@@ -21,13 +21,13 @@ A two-body system of masses $m_0$ and $m_1$ in uniform circular motion in the $x
  \vec{r}_1 = (x_1,0), x_1 > 0 \\
 </code></pre>
 
-define the positions of the corresponding masses. In this co-rotating coordinate system, each stationary (in uniform circular motion) mass is subject to two forces: the gravitational force $`\vec{f}_g`$ due to all the other masses, and the fictitious centrifugal force $`\vec{f}_c`$ due to the fact that the co-rotating coordinate system is not an inertial reference frame. In particular, our two masses $`m_0`$ and $`m_1`$ must each experience $`0`$ total force:
+define the positions of the corresponding masses. In this co-rotating coordinate system, each stationary (in uniform circular motion) mass is subject to two forces: the gravitational force $\vec{f}_g$ due to all the other masses, and the fictitious centrifugal force $\vec{f}_c$ due to the fact that the co-rotating coordinate system is not an inertial reference frame. In particular, our two masses $m_0$ and $m_1$ must each experience $0$ total force:
 
 <pre lang="math"><code>
 0 = \vec{f}_c + \vec{f}_g \qquad \qquad (1)
 </code></pre>
 
-Since both objects are rotating at constant angular velocity $`\omega`$, equation 1 yields the following for masses $`m_0`$ and $`m_1`$, respectively:
+Since both objects are rotating at constant angular velocity $\omega$, equation 1 yields the following for masses $m_0$ and $m_1$, respectively:
 <pre lang="math"><code>
 m_0 \omega^2 x_0 = \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2} \qquad \qquad (2)
 </code></pre>
@@ -35,18 +35,18 @@ m_0 \omega^2 x_0 = \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2} \qquad \qquad (2
 m_1 \omega^2 x_1 = \frac{G m_0 m_1}{\left( x_0 + x_1 \right)^2} \qquad \qquad (3)
 </code></pre>
 
-Dividing equation 2 by equation 3 results in the relation between masses $`m_0`$ and $`m_1`$ and their fixed positions in co-rotating space:
+Dividing equation 2 by equation 3 results in the relation between masses $m_0$ and $m_1$ and their fixed positions in co-rotating space:
 <pre lang="math"><code>
 \frac{x_0}{x_1} = \frac{m_1}{m_0} \qquad \qquad (4)
 </code></pre>
 
-In order to define the Lagrange points, let's consider the force on an infinitesimal mass [Scott Manley, 2021] $`m`$ at position $`\vec{r} = r\hat{r}`$. For $`m`$ in uniform circular motion about the center of mass of $`m_0`$ and $`m_1`$, we have the force equation:
+In order to define the Lagrange points, let's consider the force on an infinitesimal mass [Scott Manley, 2021] $m$ at position $\vec{r} = r\hat{r}$. For $m$ in uniform circular motion about the center of mass of $m_0$ and $m_1$, we have the force equation:
 
 <pre lang="math"><code>
 \vec{f} = \vec{f}_c\left(m,r\right) - \vec{f}_g\left(m, m_0, \vec{r}-\vec{r}_0\right) - \vec{f}_g\left(m, m_1, \vec{r}-\vec{r}_1\right) \qquad \qquad (5)
 </code></pre>
 
-Note that since this infinitesimal mass $`m`$ is stationary in the co-rotating frame, there are no other fictitious forces acting on it. For example, if $`m`$ had non-zero velocity, it would experience a Coriolis force as well. Also, the fact that $`m`$ is far less than either $`m_0`$ or $`m_1`$ allows us to ignore it's negligible contribution to the spatial configuration of this system of bodies. Finally, we are considering all masses to be point masses; the formulas for $`\vec{f}_g`$ do not hold within the physical extent of the masses (amongst other issues!).
+Note that since this infinitesimal mass $m$ is stationary in the co-rotating frame, there are no other fictitious forces acting on it. For example, if $m$ had non-zero velocity, it would experience a Coriolis force as well. Also, the fact that $m$ is far less than either $m_0$ or $m_1$ allows us to ignore it's negligible contribution to the spatial configuration of this system of bodies. Finally, we are considering all masses to be point masses; the formulas for $\vec{f}_g$ do not hold within the physical extent of the masses (amongst other issues!).
 
 Writing out equation 5 in it's full glory results in:
 <pre lang="math"><code>
@@ -63,20 +63,20 @@ Dividing out common non-zero factors yields:
 \vec{f}\left(\vec{r}\right) \propto \vec{r} - x_1 \left( x_0 + x_1 \right)^2 \frac{\vec{r}-\vec{r}_0}{\left|\vec{r}-\vec{r}_0\right|^3} - x_0 \left( x_0 + x_1 \right)^2 \frac{\vec{r}-\vec{r}_1}{\left|\vec{r}-\vec{r}_1\right|^3} \qquad \qquad (8)
 </code></pre>
 
-Equation 8 also holds in any coordinate system scaled by a constant factor $`\vec{r}' = \vec{r} \gamma`$ - as this factor would scale each of the $`x`$ and $`\vec{r}`$ in the equation and therefore each term. A convenient coordinate system to work in for this case is the normalized coordinate system:
+Equation 8 also holds in any coordinate system scaled by a constant factor $\vec{r}' = \vec{r} \gamma$ - as this factor would scale each of the $x$ and $\vec{r}$ in the equation and therefore each term. A convenient coordinate system to work in for this case is the normalized coordinate system:
 <pre lang="math"><code>
 \vec{r}_n = \frac{\vec{r}}{x_0 + x_1}
 </code></pre>
 
-It is also convenient to shift this coordinate system so that $`m_0`$ (at $`(-x_0,0)`$ in the center of mass coordinate system) is at the origin:
+It is also convenient to shift this coordinate system so that $m_0$ (at $(-x_0,0)$ in the center of mass coordinate system) is at the origin:
 <pre lang="math"><code>
 \vec{r}_n = \frac{\vec{r}+\left(x_0,0\right)}{x_0 + x_1} \qquad \qquad (9)
 </code></pre>
-which also conveniently places $`m_1`$ at $`\left(1,0\right)`$.
+which also conveniently places $m_1$ at $\left(1,0\right)$.
 
 # Lagrange points in a 2-body system in uniform circular motion about the center of mass
 
-Solutions $`\vec{r}`$ of 
+Solutions $\vec{r}$ of 
 <pre lang="math"><code>
 \vec{f}\left(\vec{r}\right) = 0 \qquad \qquad (10)
 </code></pre>
@@ -89,9 +89,9 @@ many terms will cancel out. A little more experimentation reveals that, indeed, 
 \left|\vec{r}-\vec{r}_0\right| = \left|\vec{r}-\vec{r}_1\right| = x_0 + x_1
 </code></pre>
 
-equation 10 is satisfied. These are two Lagrange points forming an equilateral triangle in $`xy`$ location with $`m_0`$ and $`m_1`$. These  are by convention referred to as $`L_4`$ and $`L_5`$, and are invariant to the mass ratio of $`m_0`$ and $`m_1`$ - although the shape of the forces _near_ $`L_4`$ and $`L_5`$ is heavily influenced by the mass ratio.
+equation 10 is satisfied. These are two Lagrange points forming an equilateral triangle in $xy$ location with $m_0$ and $m_1$. These  are by convention referred to as $L_4$ and $L_5$, and are invariant to the mass ratio of $m_0$ and $m_1$ - although the shape of the forces _near_ $L_4$ and $L_5$ is heavily influenced by the mass ratio.
 
-A little plotting of $`\log\left(\left|\vec{f}\right|\right)`$ (see figures below) reveals 3 additional Lagrange points along the $`x`$-axis of the co-rotating coordinate system. These 3 solutions lie to either side of $`m_0`$ and $`m_1`$ and another between the two masses. The solution for these Lagrange points are the roots of a fifth-order equation in $`x`$. It is a straightforward matter to use a numerical solver to obtain these 3 Lagrange points. Especially convenient is a solver (such as MATLAB's fzero()) which accepts the root brackets, specifically:
+A little plotting of $\log\left(\left|\vec{f}\right|\right)$ (see figures below) reveals 3 additional Lagrange points along the $x$-axis of the co-rotating coordinate system. These 3 solutions lie to either side of $m_0$ and $m_1$ and another between the two masses. The solution for these Lagrange points are the roots of a fifth-order equation in $x$. It is a straightforward matter to use a numerical solver to obtain these 3 Lagrange points. Especially convenient is a solver (such as MATLAB's fzero()) which accepts the root brackets, specifically:
 
 <pre lang="math"><code>
 f_x(x) = 0 \, \text{s.t.} \begin{cases}
@@ -101,9 +101,9 @@ f_x(x) = 0 \, \text{s.t.} \begin{cases}
   \end{cases}
 </code></pre>
 
-since $`\vec{f}`$ only has an $`x`$-component when evaluated at points on the $`x`$-axis. Note that the outer root limits have been set using $`n=2`$, or $`\pm 2 (x_0+x_1)`$ in the MATLAB code. It should be sufficient to use $`\pm (x_0+x_1)`$, or $`n=1`$.
+since $\vec{f}$ only has an $x$-component when evaluated at points on the $x$-axis. Note that the outer root limits have been set using $n=2$, or $\pm 2 (x_0+x_1)$ in the MATLAB code. It should be sufficient to use $\pm (x_0+x_1)$, or $n=1$.
 
-The Lagrange point table below shows the result of the root finding for Lagrange points $`L_1`$ - $`L_3`$ and the invariant $`L_4`$ and $`L_5`$ points for a range of mass ratios. The last two two-body systems are fictitious, and meant to show what happens at mass ratios near unity.
+The Lagrange point table below shows the result of the root finding for Lagrange points $L_1$ - $L_3$ and the invariant $L_4$ and $L_5$ points for a range of mass ratios. The last two two-body systems are fictitious, and meant to show what happens at mass ratios near unity.
 
 Also note that the Sun-Earth and Earth-Moon systems do not exist in isolation, do not quite orbit in a single plane, and are not populated by bodies following circular orbits!
 
