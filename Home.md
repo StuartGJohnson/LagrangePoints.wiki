@@ -14,7 +14,7 @@ John Baez, "Lagrange Points", Jan. 21 2009, https://math.ucr.edu/home/baez/lagra
 
 # Forces in a 2-body system in uniform circular motion about the center of mass
 
-A two-body system of masses $$m_0$$ and $$m_1$$ in uniform circular motion in the $$xy$$ plane about their center of mass at $$(0,0)$$ can be described in a co-rotating coordinate system such that
+A two-body system of masses \(m_0\) and \(m_1\) in uniform circular motion in the $$xy$$ plane about their center of mass at \((0,0)\) can be described in a co-rotating coordinate system such that
 
 <pre lang="math"><code>
  \vec{r}_0 = (-x_0,0), x_0 > 0 \\
