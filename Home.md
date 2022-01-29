@@ -74,7 +74,7 @@ It is also convenient to shift this coordinate system so that $m_0$ (at $(-x_0,0
 $$
 \vec{r}' = \frac{\vec{r}+\left(x_0,0\right)}{x_0 + x_1} \qquad \qquad (9)
 $$
-which also conveniently places $m_1$ at $\left(1,0\right)$.
+which also conveniently places $m_1$ at $\vec{r}_1^'\left(1,0\right)$.
 
 # Lagrange points in a 2-body system in uniform circular motion about the center of mass
 
