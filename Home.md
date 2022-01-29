@@ -65,7 +65,7 @@ $$
 \vec{f}\left(\vec{r}\right) \propto \vec{r} - x_1 \left( x_0 + x_1 \right)^2 \frac{\vec{r}-\vec{r}_0}{\left|\vec{r}-\vec{r}_0\right|^3} - x_0 \left( x_0 + x_1 \right)^2 \frac{\vec{r}-\vec{r}_1}{\left|\vec{r}-\vec{r}_1\right|^3} \qquad \qquad (8)
 $$
 
-Equation 8 also holds in any coordinate system scaled by a constant factor $\vec{r}\,' = \vec{r} \gamma$ - as this factor would scale each of the $x$ and $\vec{r}$ in the equation and therefore each term. A convenient coordinate system to work in for this case is the normalized coordinate system:
+Equation 8 also holds in any coordinate system scaled by a constant factor $\vec{r}\thinspace' = \vec{r} \gamma$ - as this factor would scale each of the $x$ and $\vec{r}$ in the equation and therefore each term. A convenient coordinate system to work in for this case is the normalized coordinate system:
 $$
 \vec{r}' = \frac{\vec{r}}{x_0 + x_1}
 $$
