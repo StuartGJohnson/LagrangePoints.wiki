@@ -97,7 +97,7 @@ A little plotting of $\log\left(\left|\vec{f}\right|\right)$ (see figures below)
 
 $$
 f_x(x) = 0 \, \text{s.t.} \begin{cases}
-     x_0 -n (x_0+x_1) < x < x_0 - \epsilon &\text{for $L_3$}\\\\\\
+     -x_0 - n (x_0+x_1) < x < -x_0 - \epsilon &\text{for $L_3$}\\\\\\
      -x_0 + \epsilon < x < x_1 - \epsilon &\text{for $L_1$}\\\\\\
      x_1 + \epsilon < x < x_1 + n (x_0+x_1) &\text{for $L_2$}
   \end{cases}
