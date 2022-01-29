@@ -67,12 +67,12 @@ $$
 
 Equation 8 also holds in any coordinate system scaled by a constant factor $\vec{r}' = \vec{r} \gamma$ - as this factor would scale each of the $x$ and $\vec{r}$ in the equation and therefore each term. A convenient coordinate system to work in for this case is the normalized coordinate system:
 $$
-\vec{r}_n = \frac{\vec{r}}{x_0 + x_1}
+\vec{r}' = \frac{\vec{r}}{x_0 + x_1}
 $$
 
 It is also convenient to shift this coordinate system so that $m_0$ (at $(-x_0,0)$ in the center of mass coordinate system) is at the origin:
 $$
-\vec{r}_n = \frac{\vec{r}+\left(x_0,0\right)}{x_0 + x_1} \qquad \qquad (9)
+\vec{r}' = \frac{\vec{r}+\left(x_0,0\right)}{x_0 + x_1} \qquad \qquad (9)
 $$
 which also conveniently places $m_1$ at $\left(1,0\right)$.
 
