@@ -48,7 +48,7 @@ $$
 \vec{f} = \vec{f}_c\left(m,r\right) - \vec{f}_g\left(m, m_0, \vec{r}-\vec{r}_0\right) - \vec{f}_g\left(m, m_1, \vec{r}-\vec{r}_1\right) \qquad \qquad (5)
 $$
 
-Note that since this infinitesimal mass $m$ is stationary in the co-rotating frame, there are no other fictitious forces acting on it. For example, if $m$ had non-zero velocity, it would experience a Coriolis force as well. Also, the fact that $m$ is far less than either $m_0$ or $m_1$ allows us to ignore it's negligible contribution to the spatial configuration of this system of bodies. Finally, we are considering all masses to be point masses; the formulas for $\vec{f}_g$ do not hold within the physical extent of the masses (amongst other issues!).
+Note that since this infinitesimal mass $m$ is stationary in the co-rotating frame, there are no other fictitious forces acting on it. For example, if $m$ had non-zero velocity in the co-rotating frame, it would experience a Coriolis force as well. Also, the fact that $m$ is far less than either $m_0$ or $m_1$ allows us to ignore it's negligible contribution to the spatial configuration of this system of bodies. Finally, we are considering all masses to be point masses; the formulas for $\vec{f}_g$ do not hold within the physical extent of the masses (amongst other issues!).
 
 Writing out equation 5 in it's full glory results in:
 $$
