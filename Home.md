@@ -1,3 +1,5 @@
+This wiki requires the MathJax for Github browser plugin. (I'm working on getting a working link here to the plugin).
+
 Welcome to the LagrangePoints wiki! The analysis below is the start of a project whose goal is the modeling of spacecraft control in [Simulink](https://www.mathworks.com/products/simulink.html) and [Modelica](https://modelica.org/). All mathematical and theoretical mistakes are to be blamed on the author of this wiki!
 
 References:
