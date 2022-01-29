@@ -29,7 +29,7 @@ $$
 0 = \vec{f}_c + \vec{f}_g \qquad \qquad (1)
 $$
 
-Note that real two-body systems do not exist in isolation, do not quite orbit in a single plane, and are not populated by bodies following circular orbits! So these are all approximations of forces acting on actual small bodies.
+Note that real two-body systems do not exist in isolation, do not quite orbit in a single plane, and are not populated by bodies following circular orbits! So we are simplifying the system for a simple mathematical treatment.
 
 Since both objects are rotating at constant angular velocity $\omega$, equation 1 yields the following for masses $m_0$ and $m_1$, respectively:
 $$
