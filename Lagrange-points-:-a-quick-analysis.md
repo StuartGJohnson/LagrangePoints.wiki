@@ -44,7 +44,7 @@ $$
 \frac{x_0}{x_1} = \frac{m_1}{m_0} \qquad \qquad (4)
 $$
 
-We are free to choose any separation distance $ d = x_0 + x_1 $. Since our masses are point masses (see below), $ \omega $ is entirely defined by our mass configuration via equations 2 and 3. Furthermore, we have, from equation 4:
+We are free to choose any separation distance $ d = x_0 + x_1 $. If our masses are point masses (see below), $ \omega $ is entirely defined by our mass configuration via equations 2 and 3. Furthermore, we have, from equation 4:
 
 $$
 x_0 = \left. d \middle/ \left(1 + \frac{m_0}{m_1} \right) \right. \\\\\\
