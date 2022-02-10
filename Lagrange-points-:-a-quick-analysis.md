@@ -44,6 +44,15 @@ $$
 \frac{x_0}{x_1} = \frac{m_1}{m_0} \qquad \qquad (4)
 $$
 
+We are free to choose any separation distance $ d = x_0 + x_1 $. Since our masses are point masses (see below), $ \omega $ is entirely defined by our mass configuration via equations 2 and 3. Furthermore, we have, from equation 4:
+
+$$
+x_0 = \frac{d}{1 + \frac{m_0}{m_1}} \\\\\\
+x_1 = d - x_0
+$$
+
+In particular, the case $ d = 1 $ is handy (see below).
+
 In order to define the Lagrange points, let's consider the force on an infinitesimal mass [Scott Manley, 2021] $m$ at position $\vec{r} = r\hat{r}$. For $m$ in uniform circular motion about the center of mass of $m_0$ and $m_1$, we have the force equation:
 
 $$
