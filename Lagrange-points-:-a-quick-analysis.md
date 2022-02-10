@@ -48,7 +48,7 @@ We are free to choose any separation distance $ d = x_0 + x_1 $. Since our masse
 
 $$
 x_0 = \frac{d}{1 + \frac{m_0}{m_1}} \\\\\\
-x_1 = \frac{m_0}{m_1}} x_0
+x_1 = \frac{m_0}{m_1} x_0
 $$
 
 In particular, the case $ d = 1 $ is handy (see below).
