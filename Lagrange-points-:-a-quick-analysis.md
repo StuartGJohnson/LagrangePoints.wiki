@@ -2,6 +2,8 @@ Rendered with: [MathJax for Github](https://chrome.google.com/webstore/detail/ma
 
 It seems you need Chrome to see Latex equations in a Github Wiki. Also note that Chrome extensions are not available in Chrome on Android or iOS.
 
+Note: if you have installed the chrome extension, and you don't see a bunch of beautifully rendered Latex equations below, try reloading the page in your browser.
+
 Welcome to the LagrangePoints wiki! The analysis below is the start of a project whose goal is the modeling of spacecraft control near Lagrange points in [Simulink](https://www.mathworks.com/products/simulink.html) and [Modelica](https://modelica.org/). All mathematical and theoretical mistakes are to be blamed on the author of this wiki!
 
 References:
